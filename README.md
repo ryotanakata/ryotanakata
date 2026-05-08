@@ -3,20 +3,20 @@ export const RyotaNakata = () => (
   <>
     <Frontend
       title="フロントエンド"
-      years={6}
+      years={7}
       languages={["JavaScript", "TypeScript", "React", "Next.js", "Liquid"]}
       markups={["HTML", "CSS", "Sass", "Scss"]}
       testing={["Jest", "Vitest"]}
     />
     <Backend
       title="バックエンド"
-      years={3}
+      years={4}
       languages={["PHP", "Laravel", "Ruby", "Ruby on Rails", "Node.js", "SQL"]}
       testing={["PHPUnit", "RSpec"]}
     />
     <Design
       title="デザイン"
-      years={12}
+      years={13}
       fields={["WEB", "UI/UX", "Graphic"]}
       tools={["Illustrator", "Photoshop", "Figma"]}
     />
